@@ -329,6 +329,10 @@ npm run build
 
 ## Screenshots
 
+![Discovery Preface](<img width="1881" height="857" alt="Screenshot (2404)" src="https://github.com/user-attachments/assets/aeeccf00-e483-417d-a49d-d6b563fc24b4" />)
+
+
+
 | View | Description |
 | :--- | :--- |
 | **Discover Deck** | Single profile card with photo, name, age, location, bio, interest pills, drag-to-swipe stamps (`LIKE` / `PASS`), and desktop Pass/Like buttons. |
