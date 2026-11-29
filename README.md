@@ -330,7 +330,7 @@ npm run build
 ## Screenshots
 
 ![Discovery Preface](https://github.com/Ajayso03/COY-Discover-/blob/2a5ca9ff055aa0aa3e596fe21be0ffccb537f242/Screenshot%20(2404).png)
-
+![Match preface](https://github.com/Ajayso03/COY-Discover-/blob/a6cf8110810341b38ba870e91b2f738dbbb26e19/Screenshot%20(2402).png)
 
 
 | View | Description |
