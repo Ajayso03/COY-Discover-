@@ -329,7 +329,7 @@ npm run build
 
 ## Screenshots
 
-![Discovery Preface](<img width="1881" height="857" alt="Screenshot (2404)" src="https://github.com/user-attachments/assets/aeeccf00-e483-417d-a49d-d6b563fc24b4" />)
+![Discovery Preface]()
 
 
 
