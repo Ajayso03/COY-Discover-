@@ -332,7 +332,7 @@ npm run build
 ![Discovery Preface](https://github.com/Ajayso03/COY-Discover-/blob/2a5ca9ff055aa0aa3e596fe21be0ffccb537f242/Screenshot%20(2404).png)
 ![Match preface](https://github.com/Ajayso03/COY-Discover-/blob/a6cf8110810341b38ba870e91b2f738dbbb26e19/Screenshot%20(2402).png)
 ![List of Matches](https://github.com/Ajayso03/COY-Discover-/blob/b625ad85cd806ada61cbef37753b55314a87a952/Screenshot%20(2403).png)
-
+![Home tab](https://github.com/Ajayso03/COY-Discover-/blob/9d3cffdbae2ad53e18a7ea1bea96eeaf1dc3e625/Screenshot%20(2410).png)
 | View | Description |
 | :--- | :--- |
 | **Discover Deck** | Single profile card with photo, name, age, location, bio, interest pills, drag-to-swipe stamps (`LIKE` / `PASS`), and desktop Pass/Like buttons. |
